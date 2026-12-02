@@ -1,0 +1,7 @@
+# Local recovery copies; keep on this computer.
+backups/
+
+server.log
+server-error.log
+
+.wfc-shared-config.json

@@ -1,0 +1,6 @@
+node_modules/
+app/curve-studio/backups/
+app/curve-studio/.wfc-shared-config.json
+*.log
+.DS_Store
+Thumbs.db
