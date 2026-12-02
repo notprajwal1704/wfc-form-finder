@@ -19,4 +19,4 @@ http.createServer(async(req,res)=>{try{const url=new URL(req.url,'http://localho
  const isStudio=url.pathname.startsWith('/wfc-studio/'),base=isStudio?studio:root,relative=decodeURIComponent(isStudio?url.pathname.slice(12):url.pathname.slice(1)),file=path.resolve(base,relative||'index.html');
  if(relative.startsWith('.')||!file.startsWith(base+path.sep)){res.writeHead(403);res.end();return;}
  const data=fs.readFileSync(file);res.writeHead(200,{'Content-Type':(mime[path.extname(file)]||'application/octet-stream')+'; charset=utf-8','Cache-Control':'no-store'});res.end(data);
- }catch(error){if(req.url.startsWith('/api/'))json(res,400,{error:error.message});else{res.writeHead(404);res.end('Not found');}}}).listen(5173,'127.0.0.1',()=>console.log('Curve Studio http://127.0.0.1:5173'));
+ }catch(error){if(req.url.startsWith('/api/'))json(res,400,{error:error.message});else{res.writeHead(404);res.end('Not found');}}}).listen(5173,'127.0.0.1',()=>console.log('WFC Form Finder http://127.0.0.1:5173'));

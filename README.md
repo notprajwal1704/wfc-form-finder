@@ -1,4 +1,4 @@
-# Seamform WFC Studio
+# WFC Form Finder
 
 A standalone app for generating and editing voxel line tiles, assembling them with WFC, replacing lines with modelled geometry, and comparing approximate gravity responses.
 
@@ -7,8 +7,8 @@ A standalone app for generating and editing voxel line tiles, assembling them wi
 Install Node.js 20 or later and Git, then run:
 
 ```sh
-git clone https://github.com/notprajwal1704/Seamform-WFC-Studio.git
-cd Seamform-WFC-Studio
+git clone https://github.com/notprajwal1704/wfc-form-finder.git
+cd wfc-form-finder
 node app/curve-studio/serve.mjs
 ```
 

@@ -1,4 +1,4 @@
-# Curve Studio
+# WFC Form Finder
 
 A browser-based tool for exploring and creating voxel centreline tiles.
 
